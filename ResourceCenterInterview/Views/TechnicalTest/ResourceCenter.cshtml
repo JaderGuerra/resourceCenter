@@ -11,20 +11,22 @@
     <div class="tt-filters" role="search">
         <label class="tt-field">
             <span>Buscar</span>
-            <input id="js-resource-search" type="text" placeholder="Titulo o resumen" />
+            <input autofocus class="tt-input" id="js-resource-search" type="text" placeholder="Titulo o resumen" />
         </label>
 
-        <label class="tt-field">
-            <span>Categoria</span>
-            <select id="js-resource-category">
-                <option value="all">Todas</option>
-                <option value="Guias">Guias</option>
-                <option value="Plantillas">Plantillas</option>
-                <option value="Videos">Videos</option>
-            </select>
-        </label>
+        <div class="tt-field-group">
+            <label class="tt-field">
+                <span>Categoria</span>
+                <select id="js-resource-category">
+                    <option value="all">Todas</option>
+                    <option value="Guias">Guias</option>
+                    <option value="Plantillas">Plantillas</option>
+                    <option value="Videos">Videos</option>
+                </select>
+            </label>
 
-        <button id="js-resource-clear" type="button" class="tt-clear">Limpiar</button>
+            <button id="js-resource-clear" type="button" class="tt-clear">Limpiar</button>
+        </div>
     </div>
 
     <p class="tt-results">
@@ -38,7 +40,8 @@
         <p>Prueba con otro texto o categoria.</p>
     </div>
 
-    <div id="js-resource-modal" class="tt-modal" hidden aria-hidden="true" role="dialog" aria-labelledby="js-modal-title">
+    <div id="js-resource-modal" class="tt-modal" hidden aria-hidden="true" role="dialog"
+         aria-labelledby="js-modal-title">
         <div class="tt-modal__overlay js-close-modal"></div>
         <article class="tt-modal__content">
             <button type="button" class="tt-modal__close js-close-modal" aria-label="Cerrar detalle">x</button>

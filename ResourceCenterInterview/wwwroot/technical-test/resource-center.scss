@@ -18,9 +18,18 @@
     color: #5f6b7a;
 }
 
+.tt-field-group {
+    display: flex;
+    gap: 12px;
+}
+
+.tt-field-group .tt-field {
+    flex: 1;
+}
+
 .tt-filters {
     display: grid;
-    grid-template-columns: 1fr 220px auto;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
     gap: 12px;
     margin-bottom: 12px;
 }
@@ -54,7 +63,7 @@
 
 .tt-grid {
     display: grid;
-    grid-template-columns: repeat(3, minmax(0, 1fr));
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
     gap: 12px;
 }
 

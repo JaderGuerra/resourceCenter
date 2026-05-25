@@ -18,9 +18,18 @@
   color: #5f6b7a;
 }
 
+.tt-field-group {
+  display: flex;
+  gap: 12px;
+}
+
+.tt-field-group .tt-field {
+  flex: 1;
+}
+
 .tt-filters {
   display: grid;
-  grid-template-columns: 1fr 220px auto;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
   gap: 12px;
   margin-bottom: 12px;
 }
@@ -29,6 +38,11 @@
   display: flex;
   flex-direction: column;
   gap: 6px;
+}
+
+.tt-input:focus {
+  outline: 2px solid #0a66cc;
+
 }
 
 .tt-field input,
@@ -54,7 +68,7 @@
 
 .tt-grid {
   display: grid;
-  grid-template-columns: repeat(3, minmax(0, 1fr));
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
   gap: 12px;
 }
 
@@ -129,3 +143,11 @@
   background: transparent;
   font-size: 20px;
 }
+
+.text-truncate {
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+/*# sourceMappingURL=resource-center.css.map */
